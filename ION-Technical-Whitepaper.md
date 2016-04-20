@@ -17,7 +17,7 @@ adam@ionomy.com
 </p>**
 **<p align=center>
 Michael Pfeiffer  
-ionomy@mpfeiffer.com
+michael@ionomy.com
 </p>**
 
 **<p align=center>
