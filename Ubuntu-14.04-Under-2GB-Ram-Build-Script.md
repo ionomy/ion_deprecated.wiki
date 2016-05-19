@@ -28,4 +28,4 @@ Step 10: Modify rpcuser and rpcpassword
 Step 11: Precc Ctrl +x to Save and exit nano
 Step 12: Run iond with command below
 
-   iond
+    iond
