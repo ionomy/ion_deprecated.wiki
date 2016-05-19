@@ -8,7 +8,7 @@ Step 2: Enter Command Below
 
 Step 4: Download File using command below
 
-   wget https://gist.githubusercontent.com/IonomyGuy/407524db3dff861756854a2b98bcb3a5/raw/79bfe3430016f70f961a5f35a1e045b7fe5e9da6/iondunder2gbbuilder.sh
+    wget https://gist.githubusercontent.com/IonomyGuy/407524db3dff861756854a2b98bcb3a5/raw/79bfe3430016f70f961a5f35a1e045b7fe5e9da6/iondunder2gbbuilder.sh
 
 Step 5: Press Ctrl + x to Save and exit nano
 Step 6: Enter Command Below
