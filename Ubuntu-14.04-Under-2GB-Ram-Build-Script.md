@@ -1,3 +1,10 @@
+This is a simple build script to generate the iond in a UBUNTU 14.04 Server with under 2GB Ram
+You will need root access to the server to run this script.
+
+Step 1: Login to Server as Root
+Step 2: Enter Command Below
+    nano iondbuilder.sh
+Step 4: Copy contents below and past into iondbuilder.sh
     #!/bin/sh
     cd ~
     echo "### Installing Ionomy Daemon for under 1GB Ram"
@@ -35,3 +42,15 @@
     sh -c 'echo "daemon=1" >> /root/.ion/ion.conf'
     sh -c 'echo "listen=1" >> /root/.ion/ion.conf'
     sh -c 'echo "dnsseed=1" >> /root/.ion/ion.conf'
+Step 5: Press Ctrl + x to Save and exit nano
+Step 6: Enter Command Below
+    chmod +x iondbuilder.sh
+Step 7: Run Command Below
+    bash ionbuilder.sh
+Step 8: Sit back and watch the fun (Get a coffee. Watch your Favorite episode of Bob Ross.)
+Step 9: Edit ion config file with command below
+    nano ~/.ion/ion.conf
+Step 10: Modify rpcuser and rpcpassword
+Step 11: Precc Ctrl +x to Save and exit nano
+Step 12: Run iond with command below
+   iond
