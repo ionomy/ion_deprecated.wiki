@@ -21,6 +21,8 @@
 
 **Delivered options must include:** Acceptance/approval on Google Play and Apple App Store. Full Send and Receive wallet functions, address creation and backup, csv transaction/history export, address book,  encryption, block explorer, command line tools and coin control options.
 
+***
+
 **Bonus Bounty: Deliver IONJ and mobile wallet together: additional 5000 ion**
 
 ***
