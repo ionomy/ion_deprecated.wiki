@@ -11,6 +11,8 @@
 **Blackcoinj Git:** https://github.com/janko33bd/bitcoinj/tree/blackcoinj
 **Dash Java:** https://github.com/fiveruns/dash-java
 
+***
+
 ##Mobile Wallet (ionj dependent)
 ###Bounty Reward: 5000 ion
 
@@ -31,8 +33,7 @@
 
 **Delivered options must include:** Ability to compile qt wallet under linux (Ubuntu 14.04 will be benchmark) and run without errors and correct visual scaling for the dark theme, and artifacting error for the default theme.
 
-
-
+***
 
 ##Electrum wallet
 ###Bounty reward: 5000 ion
@@ -45,12 +46,15 @@
 https://github.com/dashpay/electrum-dash
 https://coinomi.com/AddingSupportForANewCurrency/
 
+***
 
 ##Implement multisig
 
+***
 
 ##Darksend
 
+***
 
 ##Instant send
 ###Bounty Reward 5000 ion
