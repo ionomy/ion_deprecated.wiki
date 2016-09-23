@@ -1,5 +1,5 @@
 
-##IONJ - ion Java
+##IONJ - ion Java **
 ###Bounty Reward: 10,000 ion
 
 **ionj** - Deliver working ionj. Java based client library that implements the ion network protocol without needing a local copy of the blockchain. (Light wallet)
@@ -13,7 +13,7 @@
 
 ***
 
-##Mobile Wallet (ionj dependent)
+##Mobile Wallet (ionj dependent) **
 ###Bounty Reward: 5000 ion
 
 
@@ -23,10 +23,13 @@
 
 ***
 
-**Bonus Bounty: Deliver IONJ and mobile wallet together: additional 5000 ion**
+**Bonus Bounty: Deliver IONJ and mobile wallet together: additional 5000 ion**  **
 
 ***
 
+   ** ***THE ABOVE BOUNTIES (IONJ and ION-Mobile) ARE CURRENTLY UNDER DEVELOPMENT AND NOT ACCEPTING NEW APPLICANTS***
+
+***
 
 ##Correct Artifacting and scaling issue on Linux QT
 ###Bounty reward: 1500 ion
@@ -51,16 +54,50 @@ https://coinomi.com/AddingSupportForANewCurrency/
 ***
 
 ##Implement multisig
+###Bounty Reward: 7500 ion
+
+**Multisig wallet addresses** - A multi-signature address is an address that is associated with more than one ECDSA private key. The simplest type is an m-of-n address - it is associated with n private keys, and sending bitcoins from this address requires signatures from at least m keys. A multi-signature transaction is one that sends funds from a multi-signature address.
+
+**Delivered options must include:** Full integration into iond and ion qt wallets (Windows, Mac, Linux). At minimum must include 2-of-2 and 2-of-3 multisig wallet options. 
 
 ***
 
-##Darksend
+##ion-PrivateSend
+###Bounty Reward: 7500 ion
+
+**ion-PrivateSend:** Based on Dash, in its current implementation it adds privacy to transactions by combining identical inputs from multiple users into a single transaction with several outputs. Due to the identical inputs, transactions usually cannot be directly traced, obfuscating the flow of funds.
+
+**Delivered options must include:** Leveraging the masternode network, implement PrivateSend. Allow  users to select, at minimum, two rounds of mixing.  Random Masternodes selection to perform the coin mixing by combining identical inputs from multiple users into a single transaction with several outputs.
+
+**References/Resources:**
+**Dash Git:** https://github.com/dashpay/dash 
+**PrivateSend How-to:** https://www.dash.org/forum/threads/privatesend-what-is-how-to.8782/
+**DarkSend Documentation:** https://www.dash.org/wp-content/uploads/2014/10/DarkSendDocumentation.pdf
+
 
 ***
 
-##Instant send
-###Bounty Reward 5000 ion
+##ion-InstantSend
+###Bounty Reward: 5000 ion
 
-**ion-Instant send:** Leveraging masternodes implement InstantSend. Based on Dash, InstantSend  is a service that allows for near-instant transactions. Through this system, inputs can be locked to only specific transactions and verified by consensus of the Masternode network. 
+**ion-InstantSend:** Leveraging masternodes implement InstantSend. Based on Dash, InstantSend  is a service that allows for near-instant transactions. Through this system, inputs can be locked to only specific transactions and verified by consensus of the Masternode network. 
 
 **Delivered options must include:** Doublespend prevention. Masternode consensus, conflicting transactions and blocks are rejected. If a consensus cannot be reached, validation of the transaction occurs through standard block confirmation. Instant Send fees will be paid to the masternode network.
+
+***
+
+**Bonus Bounty Reward for delivering ion-PrivateSend and ion-InstantSend send together:** 5000 ion
+
+***
+
+##ion-Testnet Block Explorer
+###Bounty Reward: 1000 ion
+
+**ion-Testnet Explorer:** Deploy a blockchain explorer solution for the ion-testnet in order to assist with further developments and improvements to the ion core code.
+
+**Delivered options must include:** All historical block extraction information (Latest Blocks, block times, daily block count), richlist, active network/client/nodes, address tagging
+
+**References/Resources:*
+**ion block explorer at Cryptoid:** https://chainz.cryptoid.info/ion/
+
+Ionomy.com will provide hosting/vps for this project. (You may bring your own host/vps solution but ionomy will not reimburse hosting costs in that case)
