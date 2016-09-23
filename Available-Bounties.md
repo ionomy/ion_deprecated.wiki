@@ -74,9 +74,9 @@ https://coinomi.com/AddingSupportForANewCurrency/
 **Delivered options must include:** Leveraging the masternode network, implement PrivateSend. Allow  users to select, at minimum, two rounds of mixing.  Random Masternodes selection to perform the coin mixing by combining identical inputs from multiple users into a single transaction with several outputs.
 
 **References/Resources:**
-**Dash Git:** https://github.com/dashpay/dash 
-**PrivateSend How-to:** https://www.dash.org/forum/threads/privatesend-what-is-how-to.8782/
-**DarkSend Documentation:** https://www.dash.org/wp-content/uploads/2014/10/DarkSendDocumentation.pdf
+**Dash Git:** https://github.com/dashpay/dash  
+**PrivateSend How-to:** https://www.dash.org/forum/threads/privatesend-what-is-how-to.8782/  
+**DarkSend Documentation:** https://www.dash.org/wp-content/uploads/2014/10/DarkSendDocumentation.pdf  
 
 
 ***
