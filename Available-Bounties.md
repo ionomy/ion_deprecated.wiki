@@ -62,7 +62,7 @@ https://coinomi.com/AddingSupportForANewCurrency/
 
 **Multisig wallet addresses** - A multi-signature address is an address that is associated with more than one ECDSA private key. The simplest type is an m-of-n address - it is associated with n private keys, and sending bitcoins from this address requires signatures from at least m keys. A multi-signature transaction is one that sends funds from a multi-signature address.
 
-**Delivered options must include:** Full integration into iond and ion qt wallets (Windows, Mac, Linux). At minimum must include 2-of-2 and 2-of-3 multisig wallet options. 
+**Delivered options must include:** Full multi-sig integration into iond and ion qt wallets (Windows, Mac, Linux). At minimum must include 2-of-2 and 2-of-3 multisig wallet options. 
 
 ***
 
