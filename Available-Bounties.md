@@ -31,12 +31,16 @@
 
 ***
 
-##Correct Artifacting and scaling issue on Linux QT
+##Correct Artifacting and scaling issue on Linux QT **
 ###Bounty reward: 1500 ion
 
 **Visual Fixes** - Deliver visual fix to ion linux qt wallet (see examples). Visual bug is present on all versions of linux when compiling qt from source. Artifacting issue present on default theme. Dark theme will not scale properly.
 
 **Delivered options must include:** Ability to compile qt wallet under linux (Ubuntu 14.04 will be benchmark) and run without errors and correct visual scaling for the dark theme, and artifacting error for the default theme.
+
+***
+  
+  ** ***THE ABOVE BOUNTY (Linux-QT Artifacting) IS CURRENTLY UNDER DEVELOPMENT AND NOT ACCEPTING NEW APPLICANTS***
 
 ***
 
