@@ -1,3 +1,21 @@
+##ion Bounty Procedures
+
+The ionomy.com team will post a request for development and the requirements to receive the bounty reward and the size of the reward.
+
+1. Developers at large can then post their interest in seeking the bounty on github, through ionomy support or slack.
+2. Once the at-large developer deems his code complete, they will submit a pull request via ionomy github with the label of the Bounty Feature.
+3. It will then be reviewed and tested by the internal development team at ionomy.com.
+4. After initial code inspection and internal testing the update will be deployed to the testnet.
+5. A minimum of 15 days of testnet function per upgrade is required to fully validate and test the upgrade.
+6. Once tested and validated, the pull request will be merged to master code and included in the next update.
+7. When the version update is deployed Bounty funds will be released to the developer of the completed feature.
+
+***
+
+## ion Bounty Holding Address
+https://chainz.cryptoid.info/ion/address.dws?iereuy4Vn96x8oUwXEj5E5FKNeA8uHcabv.htm
+
+##Current Bounties Under Development
 
 ##IONJ - ion Java **
 ###Bounty Reward: 10,000 ion
@@ -105,3 +123,7 @@ https://coinomi.com/AddingSupportForANewCurrency/
 **ion block explorer at Cryptoid:** https://chainz.cryptoid.info/ion/
 
 Ionomy.com will provide hosting/vps for this project. (You may bring your own host/vps solution but ionomy will not reimburse hosting costs in that case)
+
+***
+
+## Completed Bounties
