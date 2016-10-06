@@ -17,7 +17,7 @@ https://chainz.cryptoid.info/ion/address.dws?iereuy4Vn96x8oUwXEj5E5FKNeA8uHcabv.
 
 ##Current Bounties Under Development
 
-##IONJ - ion Java **
+##IONJ - ion Java
 ###Bounty Reward: 10,000 ion
 
 **ionj** - Deliver working ionj. Java based client library that implements the ion network protocol without needing a local copy of the blockchain. (Light wallet)
