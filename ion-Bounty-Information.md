@@ -1,4 +1,4 @@
-##ion Bounty Procedures
+#ion Bounty Procedures
 
 The ionomy.com team will post a request for development and the requirements to receive the bounty reward and the size of the reward.
 
@@ -14,8 +14,8 @@ The ionomy.com team will post a request for development and the requirements to 
 
 ## ion Bounty Holding Address
 https://chainz.cryptoid.info/ion/address.dws?iereuy4Vn96x8oUwXEj5E5FKNeA8uHcabv.htm
-
-##Current Bounties Under Development
+***
+#Current Bounties Under Development
 
 ##IONJ - ion Java
 ###Bounty Reward: 10,000 ion
@@ -31,7 +31,7 @@ https://chainz.cryptoid.info/ion/address.dws?iereuy4Vn96x8oUwXEj5E5FKNeA8uHcabv.
 
 ***
 
-##Mobile Wallet (ionj dependent) **
+##Mobile Wallet (ionj dependent)
 ###Bounty Reward: 5000 ion
 
 
@@ -43,24 +43,17 @@ https://chainz.cryptoid.info/ion/address.dws?iereuy4Vn96x8oUwXEj5E5FKNeA8uHcabv.
 
 **Bonus Bounty: Deliver IONJ and mobile wallet together: additional 5000 ion**  **
 
-***
 
-   ** ***THE ABOVE BOUNTIES (IONJ and ION-Mobile) ARE CURRENTLY UNDER DEVELOPMENT AND NOT ACCEPTING NEW APPLICANTS***
-
-***
-
-##Correct Artifacting and scaling issue on Linux QT **
+##Correct Artifacting and scaling issue on Linux QT
 ###Bounty reward: 1500 ion
 
 **Visual Fixes** - Deliver visual fix to ion linux qt wallet (see examples). Visual bug is present on all versions of linux when compiling qt from source. Artifacting issue present on default theme. Dark theme will not scale properly.
 
 **Delivered options must include:** Ability to compile qt wallet under linux (Ubuntu 14.04 will be benchmark) and run without errors and correct visual scaling for the dark theme, and artifacting error for the default theme.
 
-***
-  
-  ** ***THE ABOVE BOUNTY (Linux-QT Artifacting) IS CURRENTLY UNDER DEVELOPMENT AND NOT ACCEPTING NEW APPLICANTS***
+****
 
-***
+#Available Bounties
 
 ##Electrum wallet
 ###Bounty reward: 5000 ion
@@ -126,4 +119,4 @@ Ionomy.com will provide hosting/vps for this project. (You may bring your own ho
 
 ***
 
-## Completed Bounties
+# Completed Bounties
