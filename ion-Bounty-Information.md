@@ -16,45 +16,6 @@ The ionomy.com team will post a request for development and the requirements to 
 https://chainz.cryptoid.info/ion/address.dws?iereuy4Vn96x8oUwXEj5E5FKNeA8uHcabv.htm
 ***
 #Current Bounties Under Development
-
-##IONJ - ion Java
-###Bounty Reward: 10,000 ion
-
-**ionj** - Deliver working ionj. Java based client library that implements the ion network protocol without needing a local copy of the blockchain. (Light wallet)
-
-**Delivered options must include:** encryption, fee calculation, multi-signing, deterministic key derivation, pluggable coin selection/coin control, extensions support and event listeners,  both async and thread-per-connection for network IO, and command line tools
-
-**References/Resources:** 
-**Bitcoinj Project:** https://bitcoinj.github.io/
-**Blackcoinj Git:** https://github.com/janko33bd/bitcoinj/tree/blackcoinj
-**Dash Java:** https://github.com/fiveruns/dash-java
-
-***
-
-##Mobile Wallet (ionj dependent)
-###Bounty Reward: 5000 ion
-
-
-**Mobile Wallet** - Deliver working mobile wallet for ios and Android.
-
-**Delivered options must include:** Acceptance/approval on Google Play and Apple App Store. Full Send and Receive wallet functions, address creation and backup, csv transaction/history export, address book,  encryption, block explorer, command line tools and coin control options.
-
-***
-
-**Bonus Bounty: Deliver IONJ and mobile wallet together: additional 5000 ion**  **
-
-
-##Correct Artifacting and scaling issue on Linux QT
-###Bounty reward: 1500 ion
-
-**Visual Fixes** - Deliver visual fix to ion linux qt wallet (see examples). Visual bug is present on all versions of linux when compiling qt from source. Artifacting issue present on default theme. Dark theme will not scale properly.
-
-**Delivered options must include:** Ability to compile qt wallet under linux (Ubuntu 14.04 will be benchmark) and run without errors and correct visual scaling for the dark theme, and artifacting error for the default theme.
-
-****
-
-#Available Bounties
-
 ##Electrum wallet
 ###Bounty reward: 5000 ion
 
@@ -68,6 +29,16 @@ https://coinomi.com/AddingSupportForANewCurrency/
 
 ***
 
+##Correct Artifacting and scaling issue on Linux QT
+###Bounty reward: 1500 ion
+
+**Visual Fixes** - Deliver visual fix to ion linux qt wallet (see examples). Visual bug is present on all versions of linux when compiling qt from source. Artifacting issue present on default theme. Dark theme will not scale properly.
+
+**Delivered options must include:** Ability to compile qt wallet under linux (Ubuntu 14.04 will be benchmark) and run without errors and correct visual scaling for the dark theme, and artifacting error for the default theme.
+
+****
+
+#Available Bounties
 ##Implement multisig
 ###Bounty Reward: 7500 ion
 
@@ -120,3 +91,31 @@ Ionomy.com will provide hosting/vps for this project. (You may bring your own ho
 ***
 
 # Completed Bounties
+
+##IONJ - ion Java
+###Bounty Reward: 10,000 ion
+
+**ionj** - Deliver working ionj. Java based client library that implements the ion network protocol without needing a local copy of the blockchain. (Light wallet)
+
+**Delivered options must include:** encryption, fee calculation, multi-signing, deterministic key derivation, pluggable coin selection/coin control, extensions support and event listeners,  both async and thread-per-connection for network IO, and command line tools
+
+**References/Resources:** 
+**Bitcoinj Project:** https://bitcoinj.github.io/
+**Blackcoinj Git:** https://github.com/janko33bd/bitcoinj/tree/blackcoinj
+**Dash Java:** https://github.com/fiveruns/dash-java
+
+***
+
+##Mobile Wallet (ionj dependent)
+###Bounty Reward: 5000 ion
+
+
+**Mobile Wallet** - Deliver working mobile wallet for ios and Android.
+
+**Delivered options must include:** Acceptance/approval on Google Play and Apple App Store. Full Send and Receive wallet functions, address creation and backup, csv transaction/history export, address book,  encryption, block explorer, command line tools and coin control options.
+
+***
+
+**Bonus Bounty: Deliver IONJ and mobile wallet together: additional 5000 ion**  **  
+
+**Mobile wallet, IONJ and Bonus Bounty Payment Transaction:** https://chainz.cryptoid.info/ion/tx.dws?439678.htm
